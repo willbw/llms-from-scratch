@@ -1,1 +1,1 @@
-from .simple_tokenizer import SimpleTokenizer
+from .simple_tokenizer import SimpleTokenizer, SimpleTokenizerV2
