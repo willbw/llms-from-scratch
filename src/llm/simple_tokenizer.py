@@ -1,0 +1,2 @@
+class SimpleTokenizer:
+    pass
